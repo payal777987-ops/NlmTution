@@ -1,0 +1,284 @@
+ /* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #252b3a;
+    line-height: 1.7;
+}
+
+
+/* Header */
+
+.header {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #dbeafe;
+}
+
+
+/* Main Container */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+
+/* Chapter Heading */
+
+.chapter-heading {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border-left: 5px solid #2563eb;
+}
+
+.chapter-tag {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.chapter-heading h2 {
+    font-size: 32px;
+    margin: 10px 0;
+    color: #172554;
+}
+
+
+/* Content Sections */
+
+.content-section {
+    background: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    scroll-margin-top: 20px;
+}
+
+.content-section h2 {
+    font-size: 23px;
+    color: #1e3a8a;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 10px;
+}
+
+
+/* Overview Cards */
+
+.overview-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.overview-card {
+    background: #eff6ff;
+    padding: 18px;
+    border-radius: 8px;
+    border: 1px solid #dbeafe;
+}
+
+.overview-card h3 {
+    color: #1d4ed8;
+    margin-bottom: 5px;
+}
+
+
+/* Topics */
+
+.topic {
+    margin-bottom: 25px;
+    padding: 18px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 4px solid #3b82f6;
+}
+
+.topic h3 {
+    color: #1e40af;
+    margin-bottom: 10px;
+}
+
+.topic ul {
+    padding-left: 22px;
+}
+
+
+/* Examples */
+
+.example {
+    background: #eaf2ff;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 7px;
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+
+/* Formula Boxes */
+
+.formula-box {
+    background: #f1f5f9;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.formula-box h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #1e40af;
+}
+
+.formula-box p {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+
+/* Questions */
+
+.question-box {
+    background: #f8fafc;
+    padding: 20px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.question-box h3 {
+    margin-bottom: 12px;
+    color: #1e3a8a;
+}
+
+.answer {
+    color: #15803d;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+/* Quick Reveal */
+
+.quick-info {
+    margin-bottom: 20px;
+}
+
+.reveal-box {
+    background: #f8fafc;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.reveal-box button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.reveal-box button:hover {
+    background: #1e40af;
+}
+
+.hidden-answer {
+    display: none;
+    color: #15803d;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+
+/* Footer */
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 22px 10px;
+    font-size: 14px;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .container {
+        width: 94%;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .chapter-heading h2 {
+        font-size: 26px;
+    }
+
+    .content-section {
+        padding: 18px;
+    }
+
+    .content-section h2 {
+        font-size: 20px;
+    }
+
+    .overview-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+.back-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 20px;
+    background: #14264e;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    /* border-bottom: 3px solid #e5b323; */
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #e5b323;
+    color: #14264e;
+}

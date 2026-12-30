@@ -1,0 +1,194 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #263238;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #123c69, #2563a6);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 16px;
+    color: #e3efff;
+}
+
+/* Navigation */
+nav {
+    background: #ffffff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    display: inline-block;
+    color: #174a7e;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e67e22;
+}
+
+/* Main Content */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Sections */
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #2563a6;
+}
+
+section h2 {
+    color: #174a7e;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+section h3 {
+    color: #2563a6;
+    margin: 15px 0 8px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+/* Lists */
+ul, ol {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Formula Boxes */
+.formula {
+    background: #eaf3ff;
+    color: #123c69;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border-left: 4px solid #2563a6;
+    font-weight: bold;
+    overflow-x: auto;
+}
+
+/* Example Boxes */
+.example {
+    background: #f8faff;
+    border: 1px solid #d9e6f5;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+
+.example h3 {
+    margin-top: 0;
+}
+
+/* Practice Questions */
+#practice li {
+    background: #f4f8ff;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+/* Reveal Button */
+button {
+    background: #2563a6;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #123c69;
+}
+
+/* Answers */
+.answer {
+    display: none;
+    background: #e8f7ed;
+    color: #176b35;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 7px;
+}
+
+/* Footer */
+footer {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav {
+        position: static;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    main {
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+}

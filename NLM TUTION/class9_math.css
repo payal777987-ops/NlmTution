@@ -1,0 +1,167 @@
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #10264B;
+    --red: #C62828;
+    --gold: #E0AD25;
+    --white: #FFFFFF;
+    --light: #F5F7FB;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--white);
+    color: var(--navy);
+}
+
+/* HEADER */
+
+header {
+    background: var(--navy);
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 5px solid var(--gold);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: var(--light);
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.hero p:first-child {
+    color: var(--red);
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    color: var(--navy);
+    margin: 12px 0;
+}
+
+.hero h3 {
+    color: var(--red);
+    margin-bottom: 12px;
+}
+
+/* CHAPTER SECTION */
+
+.container {
+    width: 88%;
+    margin: 45px auto;
+}
+
+.container h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.chapter-card {
+    text-decoration: none;
+    color: var(--navy);
+    background: var(--white);
+    padding: 25px;
+    border: 1px solid #E2E5EB;
+    border-top: 5px solid var(--gold);
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.chapter-card span {
+    color: var(--red);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.chapter-card h3 {
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.chapter-card:hover {
+    transform: translateY(-6px);
+    border-top-color: var(--red);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+    border-top: 5px solid var(--gold);
+}
+
+footer h3 {
+    color: var(--gold);
+    margin-bottom: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    .chapter-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .chapter-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
